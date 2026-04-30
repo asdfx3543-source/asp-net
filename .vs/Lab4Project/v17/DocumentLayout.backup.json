@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\WebLab4\\Lab4Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92D5DDE5-BA1C-4907-89FD-35EFDF8F0F1A}|Lab4Project\\Lab4Project.csproj|c:\\users\\hp\\desktop\\weblab4\\lab4project\\lab4project\\lab4project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{92D5DDE5-BA1C-4907-89FD-35EFDF8F0F1A}|Lab4Project\\Lab4Project.csproj|solutionrelative:lab4project\\lab4project.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D5DDE5-BA1C-4907-89FD-35EFDF8F0F1A}|Lab4Project\\Lab4Project.csproj|c:\\users\\hp\\desktop\\weblab4\\lab4project\\lab4project\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92D5DDE5-BA1C-4907-89FD-35EFDF8F0F1A}|Lab4Project\\Lab4Project.csproj|solutionrelative:lab4project\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab4Project",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WebLab4\\Lab4Project\\Lab4Project\\Lab4Project.csproj",
+              "RelativeDocumentMoniker": "Lab4Project\\Lab4Project.csproj",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WebLab4\\Lab4Project\\Lab4Project\\Lab4Project.csproj",
+              "RelativeToolTip": "Lab4Project\\Lab4Project.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T06:12:35.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\WebLab4\\Lab4Project\\Lab4Project\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Lab4Project\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\WebLab4\\Lab4Project\\Lab4Project\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Lab4Project\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-09T06:11:38.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
